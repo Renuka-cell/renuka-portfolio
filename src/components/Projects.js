@@ -6,28 +6,37 @@ const projects = [
     description:
       "Backend development for vendor, bill, and payment management with role-based access control plus analytics and dashboard reporting.",
   },
+
   {
-    title: "Cloud-Based Link Monitoring",
+    title: "Cloud-Based Link Monitoring & Reporting System",
     description:
-      "A system for detecting broken links and tracking website performance with automated monitoring, retry logic, and cloud reporting.",
+      "Developed a cloud-based platform to monitor website links, detect broken URLs, analyze response performance, and generate automated reports with cloud-based storage integration.",
   },
+
+  {
+    title: "Courier Management System",
+    description:
+      "Contributed to the development and improvement of a Courier Management System during internship. Worked on project workflows, management support, debugging, and system-related development activities.",
+  },
+
   {
     title: "Supabase Todo App",
     description:
       "A full-stack todo application with secure authentication, user-specific CRUD operations, priority tracking, and Row Level Security.",
   },
+
   {
     title: "Adaptive Edge Detection",
     description:
       "An adaptive edge detection project that combines classical image processing with machine learning to improve detection accuracy.",
   },
+
   {
     title: "Coffee Shop Sales Dashboard",
     description:
       "Built interactive dashboards using Microsoft Excel and Power BI to analyze coffee shop sales data. Included insights on revenue trends, product performance, customer behavior, and time-based sales patterns using SQL-based data handling and visualization techniques.",
   },
 
-  // ✅ NEW PROJECT ADDED (SQL Query Collection)
   {
     title: "SQL Query Collection (PostgreSQL)",
     description:

@@ -10,24 +10,29 @@ function About() {
 
       <div className="content-card about-card">
         <p>
-          I am a Computer Science undergraduate with backend-focused
-          full-stack development experience. I like building systems that are
-          reliable, easy to use, and structured well enough to grow.
+          I am a Computer Science undergraduate with experience in
+          development, management, and technical project coordination.
+          I enjoy working on practical systems that are reliable,
+          user-friendly, and well-structured.
         </p>
+
         <p>
-          As a Full Stack Developer Intern at JBB Technologies, I have worked
-          on backend APIs, analytics, and reporting features while using
-          tools such as PHP, MySQL, JavaScript, Django, and REST APIs.
+          During my internship at Prinent Technology LLP, I worked as a
+          Generalist Intern handling responsibilities related to management,
+          trainee coordination, development, and marketing activities.
         </p>
+
         <p>
-          I also have experience working with data analysis and visualization.
-          I have built dashboards using Microsoft Excel and Power BI, and have
-          worked with databases using SQL and PostgreSQL for efficient data
-          handling and reporting.
+          I also contributed to the development of a Courier Management
+          System project, where I gained hands-on experience in project
+          workflows, debugging, frontend/backend support, and system
+          management.
         </p>
+
         <p>
-          I enjoy solving technical problems, debugging carefully, and working
-          with a team to move projects from ideas to working applications.
+          I enjoy solving technical problems, learning new technologies,
+          collaborating with teams, and turning ideas into practical
+          working applications.
         </p>
 
         <div className="about-grid">
@@ -38,20 +43,23 @@ function About() {
               Institute of Technology, Chhatrapati Sambhaji Nagar.
             </p>
           </div>
+
           <div className="info-block">
             <h3>Experience</h3>
             <p>
-              Full Stack Developer Intern at JBB Technologies, working on
-              backend APIs, analytics, reporting features, and full-stack
-              application development.
+              Generalist Intern at Prinent Technology LLP, working on
+              management, trainee coordination, development, marketing,
+              and project-related activities including a Courier
+              Management System.
             </p>
           </div>
+
           <div className="info-block">
             <h3>Focus</h3>
             <p>
-              REST APIs, database-backed applications, system design,
-              data analytics, dashboard development, and practical
-              problem solving.
+              Full-stack development, project coordination, practical
+              problem solving, management activities, and system-based
+              application development.
             </p>
           </div>
         </div>

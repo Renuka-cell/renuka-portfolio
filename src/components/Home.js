@@ -1,5 +1,5 @@
 import React from "react";
-import profileImage from "../assets/renuka_profile_image.png"; // ✅ add your image here
+import profileImage from "../assets/renuka_profile_image.png";
 
 function Home() {
   return (
@@ -10,32 +10,32 @@ function Home() {
         <h1>Hi, I&apos;m Renuka.</h1>
 
         <p className="hero-note">
-          Computer Science undergraduate | Backend-focused full-stack developer
+          Computer Science undergraduate | Generalist Intern
         </p>
 
         <p className="lead">
-          I&apos;m a Computer Science undergraduate and Full Stack Developer
-          Intern at JBB Technologies. I enjoy building practical systems,
-          designing REST APIs, and turning ideas into scalable applications
-          with a clear structure and thoughtful user flow.
+          I&apos;m a Computer Science undergraduate and worked as a
+          Generalist Intern at Prinent Technology LLP, where I handled
+          responsibilities related to management, trainee coordination,
+          development, and marketing activities.
         </p>
 
         <p className="lead">
-          I also work with data-driven systems, building dashboards using
-          Microsoft Excel and Power BI, and handling structured data using
-          SQL and PostgreSQL for analytics, reporting, and decision support.
+          During my internship, I also contributed to the development of a
+          Courier Management System project while gaining practical experience
+          in full-stack development, project workflows, teamwork, and
+          problem-solving.
         </p>
 
         <div className="hero-tags">
+          <span>Management</span>
+          <span>Development</span>
+          <span>Marketing</span>
           <span>Full Stack Development</span>
-          <span>REST APIs</span>
-          <span>SQL & PostgreSQL</span>
-          <span>Power BI & Excel Dashboards</span>
           <span>Problem Solving</span>
         </div>
       </div>
 
-      {/* ✅ UPDATED PROFILE SECTION */}
       <div className="profile-card">
         <div className="profile-frame">
           <img
@@ -46,12 +46,12 @@ function Home() {
 
           <div className="profile-overlay">
             <h2>Renuka Balaji Biradar</h2>
-            <p>Full Stack Developer Intern at JBB Technologies</p>
+            <p>Generalist Intern at Prinent Technology LLP</p>
 
             <div className="profile-points">
               <span>B.Tech CSE</span>
               <span>RHCSA Certified</span>
-              <span>Backend + Data + Analytics</span>
+              <span>Management + Development + Marketing</span>
             </div>
           </div>
         </div>
